@@ -6,10 +6,10 @@
 
 **Final documents · 4 PDFs in Korean**
 
-1. [Financial AI research](https://github.com/yf560/im-bank-ai/blob/main/reports/01-financial-ai-research.pdf) · 13 pages · [Download](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/01-financial-ai-research.pdf)
-2. [Proposal summary](https://github.com/yf560/im-bank-ai/blob/main/reports/02-proposal-summary.pdf) · 2 pages · [Download](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/02-proposal-summary.pdf)
-3. [Service plan](https://github.com/yf560/im-bank-ai/blob/main/reports/03-service-plan.pdf) · 12 pages · [Download](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/03-service-plan.pdf)
-4. [Prototype verification report](https://github.com/yf560/im-bank-ai/blob/main/reports/04-prototype-verification.pdf) · 9 pages · [Download](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/04-prototype-verification.pdf)
+1. [Financial AI research](https://github.com/yf560/im-bank-ai/blob/main/reports/01-financial-ai-research.pdf) · 13 pages
+2. [Proposal summary](https://github.com/yf560/im-bank-ai/blob/main/reports/02-proposal-summary.pdf) · 2 pages
+3. [Service plan](https://github.com/yf560/im-bank-ai/blob/main/reports/03-service-plan.pdf) · 12 pages
+4. [Prototype verification report](https://github.com/yf560/im-bank-ai/blob/main/reports/04-prototype-verification.pdf) · 9 pages
 
 [Team repository](https://github.com/Seongmin1223/iM_Your_Mate)
 
