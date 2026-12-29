@@ -4,7 +4,14 @@
 
 **잔액은 앱을 열면 바로 보이는데, 은행 AI는 언제 필요할까?**
 
-**[기획·구현 보고서 PDF 보기 · 3쪽](https://github.com/yf560/im-bank-ai/blob/main/im-your-mate.pdf)**　·　[팀 원본 코드](https://github.com/Seongmin1223/iM_Your_Mate)
+**최종문서 4종 · PDF**
+
+1. [금융 AI 조사보고서](https://github.com/yf560/im-bank-ai/blob/main/reports/01-financial-ai-research.pdf) · 13쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/01-financial-ai-research.pdf)
+2. [기획안 핵심요약](https://github.com/yf560/im-bank-ai/blob/main/reports/02-proposal-summary.pdf) · 2쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/02-proposal-summary.pdf)
+3. [서비스기획안](https://github.com/yf560/im-bank-ai/blob/main/reports/03-service-plan.pdf) · 12쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/03-service-plan.pdf)
+4. [프로토타입 구현검증보고서](https://github.com/yf560/im-bank-ai/blob/main/reports/04-prototype-verification.pdf) · 9쪽 · [다운로드](https://raw.githubusercontent.com/yf560/im-bank-ai/main/reports/04-prototype-verification.pdf)
+
+[팀 원본 코드](https://github.com/Seongmin1223/iM_Your_Mate)
 
 ![똑디 선배를 선택하고 전세대출 상담을 열어 사전 입력된 항목을 확인하는 화면](images/mate-ko.png)
 
@@ -23,7 +30,3 @@ iM뱅크 일경험 팀은 국내외 금융 AI 서비스 8개와 iM뱅크 앱의 
 | 진행 상황 | [단계별 진행 화면](https://github.com/Seongmin1223/iM_Your_Mate/commit/ea7ed6a)에서 AI의 서류 준비, 공공기관을 통한 확인, 은행 심사를 구분했습니다. |
 
 계좌와 대출 조건은 시연용 예시이며 실제 신청이나 심사는 진행되지 않습니다.
-
-## 시연에서 확인할 질문
-
-초안이 완성됐을 때 고객은 은행에 신청이 접수됐다고 생각할까? 이 차이를 확인하기 위한 실험과 관찰 항목은 PDF 3쪽에 정리했습니다.
